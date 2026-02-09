@@ -1,0 +1,32 @@
+# Ski Person Re-ID Experiment
+# YOLO11 + OSNet を使用した人物検出・再識別
+
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+
+# YOLO11 (Ultralytics)
+ultralytics>=8.0.0
+
+# Person Re-ID
+# torchreid>=1.4.0  # Installed manually in setup script
+
+# Utilities
+numpy>=1.24.0
+Cython
+pillow>=10.0.0
+scipy>=1.11.0
+gdown>=4.7.0  # Required by torchreid
+
+# TFLite Export (Phase 2)
+onnx>=1.14.0
+
+onnx2tf==1.22.3
+
+tensorflow>=2.13.0
+tf_keras
+onnxscript
+onnx-graphsurgeon
+sng4onnx
+
